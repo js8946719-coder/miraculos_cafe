@@ -40,7 +40,7 @@ body {
 }
 
 
-.galería-cafe {
+.galeria-cafe {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
     gap: 25px;
